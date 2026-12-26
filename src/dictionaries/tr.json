@@ -1,0 +1,58 @@
+{
+  "meta": {
+    "title": "Berat Dimen | IT desteği ve web sitesi",
+    "description": "PC ve laptop onarımı, ağ ve sunucu kurulumu, QNAP NAS, yazıcı hizmetleri ve Next.js ile kurumsal web siteleri."
+  },
+  "common": {
+    "skip": "İçeriğe geç", "home": "Ana sayfa", "openMenu": "Menüyü aç", "closeMenu": "Menüyü kapat",
+    "theme": "Açık veya koyu temaya geç", "language": "English", "mainNav": "Ana menü", "whatsapp": "WhatsApp'tan yazın",
+    "newTab": "yeni sekmede açılır"
+  },
+  "nav": { "services": "Hizmetler", "projects": "Projeler", "about": "Hakkımda", "games": "Oyunlar", "contact": "İletişim" },
+  "hero": {
+    "title": "Bilgisayarınızı onarır, ağınızı kurar, web sitenizi yaparım.",
+    "text": "Ben Berat Dimen. 2016'dan beri donanım ve IT alanında çalışıyorum, kurumsal ve kişisel web siteleri de geliştiriyorum.",
+    "primary": "İhtiyacınızı yazın", "secondary": "Projelere bakın",
+    "panelLabel": "Hizmet seçin", "panelHint": "Bir port seçin, kabloyu oraya takayım.", "details": "Bu hizmetin ayrıntıları"
+  },
+  "home": {
+    "projectsTitle": "Tasarladım, kodladım, teslim ettim.", "projectsText": "Üretim firmasından cilt bakım markasına, farklı işler için hazırladığım web siteleri.", "projectsLink": "Bütün projeler", "projectsHide": "Daha az göster",
+    "aboutTitle": "Tornavidayla başladım, kodla devam ediyorum",
+    "aboutText": "Laptop servislerinde donanım onararak başladım. Sonra ofislerin sunucularını, ağlarını ve yedeklerini kurdum. Bugün aynı işlerin yanına web geliştirmeyi de ekledim. Yani siteniz de, sitenizi açtığınız bilgisayar da aynı kişiye emanet olabilir.",
+    "aboutLink": "Deneyimimi inceleyin",
+    "gamesTitle": "Bilgisayarınız açılırken oynayın", "gamesText": "Dört küçük oyun hazırladım. Hepsi tarayıcıda çalışır, en iyi skorunuz cihazınızda saklanır."
+  },
+  "services": {
+    "title": "Hizmetler", "text": "Bozulan bir laptoptan sıfırdan kurulacak bir ofis ağına kadar yardımcı olduğum konular.",
+    "items": "Neler yapıyorum", "steps": "Nasıl ilerliyoruz", "others": "Diğer hizmetler",
+    "message": "Merhaba Berat, şu hizmet için yazıyorum: "
+  },
+  "projects": {
+    "title": "Projeler", "text": "Tasarlayıp geliştirdiğim web siteleri ve uygulamalar.",
+    "features": "Projede neler var", "stack": "Kullanılan teknolojiler", "visit": "Siteyi ziyaret edin", "next": "Sıradaki proje",
+    "gallery": "Ekran görüntüleri", "show": "Görseli göster",
+    "slotTitle": "Buraya sizin siteniz gelebilir", "slotText": "Aklınızdaki siteyi birkaç cümleyle anlatın, üzerine konuşalım.", "slotLink": "Projenizi anlatın"
+  },
+  "about": {
+    "title": "Hakkımda",
+    "text": "IT sistem ve destek uzmanıyım, aynı zamanda web geliştiriyorum. Sunucu, Active Directory, ağ, yedekleme ve QNAP NAS sistemleriyle çalışıyorum. Bir sorunla karşılaştığımda önce nedenini bulurum, sonra çözerim.",
+    "photo": "Berat Dimen dizüstü bilgisayarının başında", "cv": "CV'yi indirin",
+    "experience": "Deneyim", "education": "Eğitim", "skills": "Yetenekler", "languages": "Diller"
+  },
+  "games": {
+    "title": "Oyunlar", "text": "Kısa bir mola için dört küçük oyun.", "play": "Oyna", "others": "Diğer oyunlar",
+    "start": "Başla", "again": "Yeniden oyna", "best": "En iyi", "moves": "Hamle", "score": "Skor", "time": "Süre", "seconds": "sn",
+    "size": "Zorluk", "easy": "Kolay", "medium": "Orta", "hard": "Zor",
+    "networkWon": "Ağ hazır, herkes çevrimiçi!", "bugOver": "Süre doldu!", "memoryWon": "Bütün parçalar eşleşti!", "snakeOver": "Kablo dolandı!",
+    "tile": "Kablo", "online": "bağlı", "offline": "bağlı değil", "card": "Kapalı kart", "bug": "Böcek", "file": "Sağlam dosya", "empty": "Boş",
+    "up": "Yukarı", "down": "Aşağı", "left": "Sol", "right": "Sağ", "board": "Oyun alanı"
+  },
+  "contact": {
+    "title": "Neye ihtiyacınız var?", "text": "Arızayı ya da aklınızdaki siteyi birkaç cümleyle yazın. Mesajınız WhatsApp'ta veya e-posta uygulamanızda hazır açılır, göndermek size kalır.",
+    "name": "Adınız", "topic": "Konu", "other": "Başka bir konu", "message": "Mesajınız", "messageHint": "Örneğin cihazın modeli, sorunun ne zaman başladığı ya da sitenin ne için olacağı.",
+    "viaWhatsapp": "WhatsApp'ta aç", "viaEmail": "E-postada aç", "direct": "Doğrudan ulaşın", "phone": "Telefon", "email": "E-posta",
+    "greeting": "Merhaba Berat, ben"
+  },
+  "footer": { "text": "IT desteği ve web geliştirme", "cta": "Bir sorun mu var, yoksa bir fikir mi?" },
+  "notFound": { "title": "Bu porta takılı bir şey yok", "text": "Aradığınız sayfa taşınmış ya da hiç olmamış olabilir.", "link": "Ana sayfaya dönün" }
+}

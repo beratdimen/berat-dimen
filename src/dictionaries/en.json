@@ -1,0 +1,58 @@
+{
+  "meta": {
+    "title": "Berat Dimen | IT support and websites",
+    "description": "PC and laptop repair, network and server setup, QNAP NAS, printer services and business websites built with Next.js."
+  },
+  "common": {
+    "skip": "Skip to content", "home": "Home", "openMenu": "Open menu", "closeMenu": "Close menu",
+    "theme": "Switch between light and dark theme", "language": "Türkçe", "mainNav": "Main menu", "whatsapp": "Message on WhatsApp",
+    "newTab": "opens in a new tab"
+  },
+  "nav": { "services": "Services", "projects": "Projects", "about": "About", "games": "Games", "contact": "Contact" },
+  "hero": {
+    "title": "I fix your computer, set up your network and build your website.",
+    "text": "I'm Berat Dimen. I've worked in hardware and IT since 2016, and I also build websites for companies and individuals.",
+    "primary": "Tell me what you need", "secondary": "See the projects",
+    "panelLabel": "Choose a service", "panelHint": "Pick a port and I'll plug the cable in.", "details": "More about this service"
+  },
+  "home": {
+    "projectsTitle": "Designed, coded, delivered.", "projectsText": "Websites I've made for different kinds of business, from a machine manufacturer to a skincare brand.", "projectsLink": "All projects", "projectsHide": "Show fewer",
+    "aboutTitle": "I started with a screwdriver and kept going with code",
+    "aboutText": "I began by repairing hardware in laptop repair shops. Then I set up servers, networks and backups for offices. Today I do web development alongside all of that, so the same person can look after your website and the computer you open it on.",
+    "aboutLink": "See my experience",
+    "gamesTitle": "Something to play while your computer boots", "gamesText": "I made four small games. They run in the browser and keep your best score on your device."
+  },
+  "services": {
+    "title": "Services", "text": "What I can help with, from a broken laptop to an office network built from scratch.",
+    "items": "What I do", "steps": "How it works", "others": "Other services",
+    "message": "Hi Berat, I'm writing about this service: "
+  },
+  "projects": {
+    "title": "Projects", "text": "Websites and apps I designed and developed.",
+    "features": "What's in it", "stack": "Built with", "visit": "Visit the site", "next": "Next project",
+    "gallery": "Screenshots", "show": "Show image",
+    "slotTitle": "Your site could go here", "slotText": "Describe the site you have in mind in a few sentences and we'll take it from there.", "slotLink": "Describe your project"
+  },
+  "about": {
+    "title": "About me",
+    "text": "I'm an IT systems and support specialist who also builds websites. I work with servers, Active Directory, networks, backups and QNAP NAS systems. When something goes wrong, I find the cause first and then fix it.",
+    "photo": "Berat Dimen working at a laptop", "cv": "Download CV (Turkish)",
+    "experience": "Experience", "education": "Education", "skills": "Skills", "languages": "Languages"
+  },
+  "games": {
+    "title": "Games", "text": "Four small games for a short break.", "play": "Play", "others": "Other games",
+    "start": "Start", "again": "Play again", "best": "Best", "moves": "Moves", "score": "Score", "time": "Time", "seconds": "s",
+    "size": "Difficulty", "easy": "Easy", "medium": "Medium", "hard": "Hard",
+    "networkWon": "The network is up. Everyone's online!", "bugOver": "Time's up!", "memoryWon": "All parts matched!", "snakeOver": "The cable got tangled!",
+    "tile": "Cable", "online": "connected", "offline": "not connected", "card": "Face-down card", "bug": "Bug", "file": "Good file", "empty": "Empty",
+    "up": "Up", "down": "Down", "left": "Left", "right": "Right", "board": "Game board"
+  },
+  "contact": {
+    "title": "What do you need?", "text": "Describe the fault or the site you have in mind in a few sentences. Your message opens ready to send in WhatsApp or your email app.",
+    "name": "Your name", "topic": "Topic", "other": "Something else", "message": "Your message", "messageHint": "For example the device model, when the problem started or what the site is for.",
+    "viaWhatsapp": "Open in WhatsApp", "viaEmail": "Open in email", "direct": "Contact me directly", "phone": "Phone", "email": "Email",
+    "greeting": "Hi Berat, I'm"
+  },
+  "footer": { "text": "IT support and web development", "cta": "Got a problem, or an idea?" },
+  "notFound": { "title": "Nothing is plugged into this port", "text": "The page you're looking for may have moved or never existed.", "link": "Go to the home page" }
+}
