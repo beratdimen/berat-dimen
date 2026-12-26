@@ -16,6 +16,7 @@ export default async function ProjectList({ projects, offset = 0, headingLevel, 
           lang={lang}
           headingLevel={headingLevel}
           newTabLabel={t.common.newTab}
+          imageAlt={t.projects.imageAlt}
           eager={eager && index < 2}
           className={span(index + offset)}
         />

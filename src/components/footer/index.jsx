@@ -2,6 +2,7 @@ import Link from "next/link";
 import Container from "@/components/container";
 import Icon from "@/components/icon";
 import ButtonLink from "@/components/button-link";
+import { services } from "@/data/services";
 import { navItems, site, whatsappLink } from "@/data/site";
 import { getI18n } from "@/lib/i18n";
 
@@ -22,7 +23,18 @@ export default async function Footer() {
             {t.common.whatsapp}
           </ButtonLink>
         </div>
-        <div className="mt-14 flex flex-col gap-8 border-t border-rack-line pt-8 md:flex-row md:items-center md:justify-between">
+        <nav aria-label={t.nav.services} className="mt-14 border-t border-rack-line pt-8">
+          <ul className="grid gap-x-8 gap-y-2 sm:grid-cols-2 lg:grid-cols-3">
+            {services.map((service) => (
+              <li key={service.slug}>
+                <Link href={`/${lang}/services/${service.slug}`} className="inline-block py-1 text-white/85 hover:text-cyan">
+                  {service.title[lang]}
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </nav>
+        <div className="mt-8 flex flex-col gap-8 border-t border-rack-line pt-8 md:flex-row md:items-center md:justify-between">
           <p className="text-white/75">
             <span className="block font-semibold text-white">{site.name}</span>
             {t.footer.text}

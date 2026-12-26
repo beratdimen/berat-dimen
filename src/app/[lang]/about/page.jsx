@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Container from "@/components/container";
+import JsonLd from "@/components/json-ld";
 import ButtonLink from "@/components/button-link";
 import ExperienceList from "@/components/experience-list";
 import SkillGroups from "@/components/skill-groups";
@@ -7,10 +8,11 @@ import EducationList from "@/components/education-list";
 import { site } from "@/data/site";
 import { getI18n } from "@/lib/i18n";
 import { pageMetadata } from "@/lib/metadata";
+import { breadcrumbSchema } from "@/lib/schema";
 
 export async function generateMetadata() {
   const { lang, t } = await getI18n();
-  return pageMetadata({ lang, path: "/about", title: t.about.title, description: t.about.text });
+  return pageMetadata({ lang, path: "/about", ...t.seo.about });
 }
 
 export default async function AboutPage() {
@@ -18,6 +20,7 @@ export default async function AboutPage() {
 
   return (
     <Container className="space-y-20 pt-14 sm:space-y-28 sm:pt-20">
+      <JsonLd data={breadcrumbSchema(lang, t, [{ name: t.nav.about, path: "/about" }])} />
       <div className="grid items-end gap-10 md:grid-cols-[7fr_5fr] md:gap-16">
         <div>
           <h1 className="text-5xl sm:text-7xl">{t.about.title}</h1>

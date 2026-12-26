@@ -1,6 +1,8 @@
 export const site = {
   name: "Berat Dimen",
   url: "https://www.beratdimen.com.tr",
+  // Hizmet verilen şehir: yerel aramalarda kullanılır
+  city: { tr: "İstanbul", en: "Istanbul" },
   email: "beratefedimen@hotmail.com",
   phone: "+905396729215",
   phoneLabel: "+90 539 672 92 15",

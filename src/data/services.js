@@ -3,7 +3,7 @@ export const services = [
     slug: "pc-laptop",
     icon: "laptop",
     short: { tr: "PC ve laptop", en: "PC and laptop" },
-    title: { tr: "PC ve laptop bakım, onarım", en: "PC and laptop repair" },
+    title: { tr: "Bilgisayar ve laptop tamiri, bakımı", en: "Computer and laptop repair" },
     summary: {
       tr: "Açılmayan, ısınan ya da yavaşlayan bilgisayarın sorununu bulur ve gideririm.",
       en: "I find and fix what makes your computer slow, hot or unwilling to start.",
@@ -91,7 +91,7 @@ export const services = [
     slug: "printers",
     icon: "printer",
     short: { tr: "Yazıcı", en: "Printers" },
-    title: { tr: "Yazıcı kurulum, bakım ve kiralama", en: "Printer setup, maintenance and rental" },
+    title: { tr: "Yazıcı tamiri, bakımı ve kiralama", en: "Printer repair, service and rental" },
     summary: {
       tr: "Yazıcınızı kurar, bakımını yapar, isterseniz kiralık yazıcı sağlarım.",
       en: "I install and service your printer, or supply a rental one if you prefer.",

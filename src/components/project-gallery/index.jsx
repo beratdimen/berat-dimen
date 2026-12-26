@@ -11,7 +11,7 @@ export default function ProjectGallery({ images, title, color, labels }) {
       <div style={{ backgroundColor: color }} className="grid place-items-center rounded-2xl px-4 py-10 sm:px-16 sm:py-16">
         <Image
           src={images[active]}
-          alt={`${title}, ${active + 1}/${images.length}`}
+          alt={`${title} ${labels.imageAlt}, ${active + 1}/${images.length}`}
           width={930}
           height={532}
           sizes="(min-width: 1024px) 860px, 90vw"

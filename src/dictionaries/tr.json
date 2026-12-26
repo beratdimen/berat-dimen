@@ -1,7 +1,14 @@
 {
   "meta": {
-    "title": "Berat Dimen | IT desteği ve web sitesi",
-    "description": "PC ve laptop onarımı, ağ ve sunucu kurulumu, QNAP NAS, yazıcı hizmetleri ve Next.js ile kurumsal web siteleri."
+    "title": "Bilgisayar, yazıcı tamiri ve web sitesi İstanbul | Berat Dimen",
+    "description": "İstanbul'da bilgisayar, laptop, yazıcı ve elektronik alet tamiri, bakım ve onarım. Ofis ağı, QNAP NAS ve kurumsal web sitesi yapımı. WhatsApp'tan yazın."
+  },
+  "seo": {
+    "services": { "title": "Bilgisayar, yazıcı ve elektronik tamiri, web sitesi", "description": "İstanbul'da bilgisayar, laptop, yazıcı ve elektronik alet tamiri, bakım ve kurulum. Ayrıca ofis ağı, QNAP NAS ve kurumsal web sitesi yapımı." },
+    "projects": { "title": "Web sitesi örnekleri ve projeler", "description": "Tasarlayıp geliştirdiğim kurumsal web siteleri ve uygulamalar: Cosmetic Med, Seri Makina, Val Holding ve Quiz App." },
+    "about": { "title": "Hakkımda: IT uzmanı ve web geliştirici", "description": "Berat Dimen, 2016'dan beri donanım ve IT alanında çalışan IT sistem ve destek uzmanı ve web geliştirici. Deneyim, eğitim, yetenekler ve CV." },
+    "games": { "title": "Ücretsiz tarayıcı oyunları", "description": "İndirmeden oynanan dört küçük oyun: Ağı bağla, Bug avı, Donanım hafızası ve Kablo yılanı." },
+    "contact": { "title": "İletişim: tamir, IT desteği ve web sitesi", "description": "Bilgisayar, yazıcı ya da elektronik alet tamiri, IT desteği ve web sitesi için WhatsApp, telefon ya da e-postayla bana ulaşın." }
   },
   "common": {
     "skip": "İçeriğe geç", "home": "Ana sayfa", "openMenu": "Menüyü aç", "closeMenu": "Menüyü kapat",
@@ -24,11 +31,11 @@
   },
   "services": {
     "title": "Hizmetler", "text": "Bozulan bir laptoptan sıfırdan kurulacak bir ofis ağına kadar yardımcı olduğum konular.",
-    "items": "Neler yapıyorum", "steps": "Nasıl ilerliyoruz", "others": "Diğer hizmetler",
+    "items": "Neler yapıyorum", "steps": "Nasıl ilerliyoruz", "others": "Diğer hizmetler", "faq": "Sık sorulan sorular",
     "message": "Merhaba Berat, şu hizmet için yazıyorum: "
   },
   "projects": {
-    "title": "Projeler", "text": "Tasarlayıp geliştirdiğim web siteleri ve uygulamalar.",
+    "title": "Projeler", "imageAlt": "web sitesi ekran görüntüsü", "text": "Tasarlayıp geliştirdiğim web siteleri ve uygulamalar.",
     "features": "Projede neler var", "stack": "Kullanılan teknolojiler", "visit": "Siteyi ziyaret edin", "next": "Sıradaki proje",
     "gallery": "Ekran görüntüleri", "show": "Görseli göster",
     "slotTitle": "Buraya sizin siteniz gelebilir", "slotText": "Aklınızdaki siteyi birkaç cümleyle anlatın, üzerine konuşalım.", "slotLink": "Projenizi anlatın"

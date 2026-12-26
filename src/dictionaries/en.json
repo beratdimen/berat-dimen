@@ -1,7 +1,14 @@
 {
   "meta": {
-    "title": "Berat Dimen | IT support and websites",
-    "description": "PC and laptop repair, network and server setup, QNAP NAS, printer services and business websites built with Next.js."
+    "title": "Computer, printer repair and websites in Istanbul | Berat Dimen",
+    "description": "Computer, laptop, printer and electronics repair in Istanbul. Office networks, QNAP NAS and business websites. Message me on WhatsApp."
+  },
+  "seo": {
+    "services": { "title": "Computer, printer and electronics repair, websites", "description": "Computer, laptop, printer and electronics repair in Istanbul, plus office networks, QNAP NAS and business websites." },
+    "projects": { "title": "Website examples and projects", "description": "Business websites and apps I designed and developed: Cosmetic Med, Seri Makina, Val Holding and Quiz App." },
+    "about": { "title": "About: IT specialist and web developer", "description": "Berat Dimen is an IT systems and support specialist and web developer who has worked in hardware and IT since 2016. Experience, education, skills and CV." },
+    "games": { "title": "Free browser games", "description": "Four small games with nothing to download: Connect the network, Bug hunt, Hardware memory and Cable snake." },
+    "contact": { "title": "Contact: repairs, IT support and websites", "description": "Reach me by WhatsApp, phone or email about computer, printer and electronics repair, IT support or a new website." }
   },
   "common": {
     "skip": "Skip to content", "home": "Home", "openMenu": "Open menu", "closeMenu": "Close menu",
@@ -24,11 +31,11 @@
   },
   "services": {
     "title": "Services", "text": "What I can help with, from a broken laptop to an office network built from scratch.",
-    "items": "What I do", "steps": "How it works", "others": "Other services",
+    "items": "What I do", "steps": "How it works", "others": "Other services", "faq": "Frequently asked questions",
     "message": "Hi Berat, I'm writing about this service: "
   },
   "projects": {
-    "title": "Projects", "text": "Websites and apps I designed and developed.",
+    "title": "Projects", "imageAlt": "website screenshot", "text": "Websites and apps I designed and developed.",
     "features": "What's in it", "stack": "Built with", "visit": "Visit the site", "next": "Next project",
     "gallery": "Screenshots", "show": "Show image",
     "slotTitle": "Your site could go here", "slotText": "Describe the site you have in mind in a few sentences and we'll take it from there.", "slotLink": "Describe your project"

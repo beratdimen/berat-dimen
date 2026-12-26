@@ -1,12 +1,14 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import Container from "@/components/container";
+import JsonLd from "@/components/json-ld";
 import PageHeading from "@/components/page-heading";
 import ButtonLink from "@/components/button-link";
 import ProjectGallery from "@/components/project-gallery";
 import { getProject, projects } from "@/data/projects";
 import { getI18n } from "@/lib/i18n";
 import { pageMetadata } from "@/lib/metadata";
+import { breadcrumbSchema, projectSchema } from "@/lib/schema";
 
 // İçerik koddan geldiği için sayfa bütünüyle önceden üretilir
 export const ensureStatic = "navigation";
@@ -20,7 +22,7 @@ export async function generateMetadata({ params }) {
   const [{ slug }, { lang }] = await Promise.all([params, getI18n()]);
   const project = getProject(slug);
   if (!project) return {};
-  return pageMetadata({ lang, path: `/projects/${slug}`, title: project.title, description: project.summary[lang] });
+  return pageMetadata({ lang, path: `/projects/${slug}`, title: `${project.title}, ${project.kind[lang].toLocaleLowerCase(lang)}`, description: project.summary[lang] });
 }
 
 export default async function ProjectPage({ params }) {
@@ -31,6 +33,13 @@ export default async function ProjectPage({ params }) {
 
   return (
     <Container>
+      <JsonLd data={projectSchema(lang, project)} />
+      <JsonLd
+        data={breadcrumbSchema(lang, t, [
+          { name: t.nav.projects, path: "/projects" },
+          { name: project.title, path: `/projects/${slug}` },
+        ])}
+      />
       <PageHeading title={project.title} text={project.summary[lang]}>
         {project.live && (
           <ButtonLink href={project.live} icon="external" className="mt-8">

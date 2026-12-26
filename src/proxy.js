@@ -6,7 +6,8 @@ function preferredLocale(request) {
   if (hasLocale(saved)) return saved;
 
   const browser = request.headers.get("accept-language");
-  if (!browser) return defaultLocale;
+  // Arama botları dil belirtmez ya da "*" gönderir
+  if (!browser || browser.startsWith("*")) return defaultLocale;
   return browser.toLowerCase().startsWith("tr") ? "tr" : "en";
 }
 
